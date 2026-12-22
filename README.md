@@ -1,7 +1,6 @@
 ### Olá, sou o Michael 👋
 
-💻 Desenvolvedor Full Stack Júnior | React • Node.js • MongoDB • Flutter • Python
-
+💻 Desenvolvedor Full Stack Júnior | React • Node.js • MongoDB • Flutter • Python (FastAPI) • TypeScript • JavaScript • Express • Angular • MySQL • Docker • Jest
 Tecnólogo em Desenvolvimento Full Stack (Estácio) e cursando Técnico em
 Desenvolvimento de Sistemas (Senai, conclusão em 2027).
 
